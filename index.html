@@ -3,9 +3,360 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./assests/css/bootstrap.min.css">
+  <link rel="stylesheet" href="./assests/css/style.css">
+  <link rel="stylesheet" href="./assests/css/Navbar.css">
+  <link rel="stylesheet" href="./assests/css//home.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <title>Document</title>
 </head>
 <body>
+
+
+<!-- navbar section -->
+
+<nav class="navbar navbar-expand-lg">
+
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#home">
+            <img src="./assests//images/marksman.png  " 
+                 alt="Marksmen Group Logo">
+        </a>
+
+
+        <!-- Mobile Toggle Button -->
+        <button class="navbar-toggler" 
+                type="button" 
+                data-bs-toggle="collapse" 
+                data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span> 
+
+        </button>
+
+
+        <!-- Navbar Menu -->
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+
+            <ul class="navbar-nav ms-auto align-items-center">
+
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">
+                        Home
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">
+                        About Us
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#services">
+                        Services
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#industries">
+                        Industries
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#projects">
+                        Projects
+                    </a>
+                </li>
+
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#contact">
+                        Contact
+                    </a>
+                </li>
+
+
+                <!-- CTA Button -->
+                <li class="nav-item ms-lg-3">
+
+                    <a href="#contact" class="btn quote-btn">
+                        Get Quote
+                    </a>
+
+                </li>
+
+
+            </ul>
+
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- hero courosel  -->
+ 
+ <section class="hero-carousel">
+
+<div id="heroSlider" 
+     class="carousel slide carousel-fade"
+     data-bs-ride="carousel"
+     data-bs-interval="4000">
+
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+
+        <button type="button"
+        data-bs-target="#heroSlider"
+        data-bs-slide-to="0"
+        class="active"></button>
+
+
+        <button type="button"
+        data-bs-target="#heroSlider"
+        data-bs-slide-to="1"></button>
+
+
+        <button type="button"
+        data-bs-target="#heroSlider"
+        data-bs-slide-to="2"></button>
+
+    </div>
+
+
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+
+            <img src="./assests/images/hero-2.jpg"
+            class="d-block w-100"
+            alt="Infrastructure">
+
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="carousel-caption">
+
+                <span class="hero-tag">
+                    MARKSMEN GROUP
+                </span>
+
+
+                <h1>
+                    Building Trust.
+                    <br>
+                    Delivering Excellence.
+                </h1>
+
+
+                <p>
+                    Professional infrastructure solutions
+                    powering India's growth.
+                </p>
+
+
+                <div class="hero-buttons">
+
+                    <a href="#about"
+                    class="btn primary-btn">
+                        Explore More
+                    </a>
+
+
+                    <a href="#contact"
+                    class="btn secondary-btn">
+                        Contact Us
+                    </a>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+
+
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+
+
+            <img src="./assests//images/hero-1.jpeg"
+            class="d-block w-100"
+            alt="Equipment">
+
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="carousel-caption">
+
+
+                <span class="hero-tag">
+                    ADVANCED SOLUTIONS
+                </span>
+
+
+                <h1>
+                    Powering
+                    Infrastructure Growth
+                </h1>
+
+
+                <p>
+                    Delivering reliable equipment
+                    and industrial solutions.
+                </p>
+
+
+            </div>
+
+        </div>
+
+
+
+
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+
+
+            <img src="./assests//images/hero-3.jpg"
+            class="d-block w-100"
+            alt="Industry">
+
+
+            <div class="hero-overlay"></div>
+
+
+            <div class="carousel-caption">
+
+
+                <span class="hero-tag">
+                    40+ YEARS EXPERIENCE
+                </span>
+
+
+                <h1>
+                    Trusted Partner
+                    For Tomorrow
+                </h1>
+
+
+                <p>
+                    Built on experience,
+                    quality and commitment.
+                </p>
+
+
+            </div>
+
+
+        </div>
+
+
+    </div>
+
+
+    <!-- Controls -->
+
+    <button class="carousel-control-prev"
+    type="button"
+    data-bs-target="#heroSlider"
+    data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+
+    </button>
+
+
+
+    <button class="carousel-control-next"
+    type="button"
+    data-bs-target="#heroSlider"
+    data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+
+    </button>
+
+
+</div>
+
+</section>
+
+ <!-- Hero section  -->
+<section id="home" class="hero">
+<div class="container">
+  <div class="row align-items-center">
+
+    <!-- left side -->
+     <div class="col-lg-6">
+      <p class="hero-subtitle">MARKSMeN GROUP</p>
+      <h1>Building Trust.</h1>
+      <h1>Delivering Excellence.</h1>
+
+      <p>
+       Headquartered in Bhopal, Madhya Pradesh,
+      Marksmen Group provides infrastructure
+      solutions across Central India.
+     </p>  
+
+
+        <!-- hero button -->
+      <div class="hero-button">
+        <a href="#about" class="btn btn-primary">Explore More</a>
+
+        <a href="#contact" class="btn btn-outline-light">contat Us </a>
+      </div>    
+     </div>
+
+     <!-- right side -->
+     <div class="colo-lg-6">
   
+     <img src="./assests//images/compony mark.jpeg" alt="marksman-compony-image">
+
+     </div>
+  </div>
+
+</div>
+</section>
+
+
+ <!-- about section -->
+
+
+
+ <!-- contact section -->
+
+
+
+ <!-- footer section -->
+
+
+
+<script src="./assests/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+
 </body>
 </html>

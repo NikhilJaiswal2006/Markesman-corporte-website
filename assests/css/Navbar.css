@@ -1,0 +1,82 @@
+*{
+  margin: 0;
+  padding: 0;
+
+}
+html{
+    scroll-behavior: smooth;
+}
+
+/* navbar */
+.navbar{
+    background:white;
+    padding:20px 0;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+
+.navbar-brand img{
+
+    width:160px;
+
+}
+
+
+.nav-link{
+
+    color:#222;
+    font-size:16px;
+    font-weight:500;
+    margin:0 10px;
+    position:relative;
+
+}
+
+
+.nav-link::after{
+
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-5px;
+    width:0;
+    height:2px;
+    background:#ff6b00;
+    transition:0.3s;
+
+}
+
+
+.nav-link:hover::after{
+
+    width:100%;
+
+}
+
+
+.nav-link:hover{
+
+    color:#ff6b00;
+
+}
+
+
+/* Quote Button */
+
+.quote-btn{
+
+    background:#ff6b00;
+    color:white;
+    padding:12px 25px;
+    border-radius:30px;
+    font-weight:600;
+
+}
+
+
+.quote-btn:hover{
+
+    background:#0b1f3a;
+    color:white;
+
+}
