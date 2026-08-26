@@ -1,0 +1,324 @@
+/* ================= QUOTE MODAL ================= */
+
+.quote-modal {
+
+    border: none;
+
+    border-radius: 0;
+
+    overflow: hidden;
+
+    background: #ffffff;
+
+}
+
+
+/* Header */
+
+.quote-modal-header {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding: 40px 45px 30px;
+
+    background: #191919;
+
+    color: #ffffff;
+
+}
+
+
+.quote-modal-label {
+
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #c6922d;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+}
+
+
+.quote-modal-header h2 {
+
+    margin: 0 0 10px;
+
+    font-size: 32px;
+
+    font-weight: 700;
+
+}
+
+
+.quote-modal-header p {
+
+    max-width: 500px;
+
+    margin: 0;
+
+    color: #999999;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+}
+
+
+/* Close */
+
+.quote-close {
+
+    width: 38px;
+
+    height: 38px;
+
+    border: 1px solid #444;
+
+    background: transparent;
+
+    color: #ffffff;
+
+    font-size: 25px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.quote-close:hover {
+
+    background: #c6922d;
+
+    border-color: #c6922d;
+
+}
+
+
+/* Form Body */
+
+.quote-form-body {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 22px;
+
+    padding: 35px 45px;
+
+}
+
+
+.quote-field {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+
+.quote-full {
+
+    grid-column: 1 / -1;
+
+}
+
+
+.quote-field label {
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    color: #444;
+
+    letter-spacing: 0.5px;
+
+}
+
+
+.quote-field input,
+
+.quote-field select,
+
+.quote-field textarea {
+
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #dddddd;
+
+    background: #fafafa;
+
+    outline: none;
+
+    color: #222;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    transition: border-color 0.3s ease;
+
+}
+
+
+.quote-field textarea {
+
+    resize: vertical;
+
+}
+
+
+.quote-field input:focus,
+
+.quote-field select:focus,
+
+.quote-field textarea:focus {
+
+    border-color: #c6922d;
+
+    background: #ffffff;
+
+}
+
+
+/* Footer */
+
+.quote-modal-footer {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    padding: 20px 45px;
+
+    border-top: 1px solid #eeeeee;
+
+}
+
+
+.quote-modal-footer > span {
+
+    color: #999999;
+
+    font-size: 10px;
+
+}
+
+
+/* Submit */
+
+.quote-submit {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 13px 22px;
+
+    border: none;
+
+    background: #c6922d;
+
+    color: #ffffff;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.quote-submit span {
+
+    font-size: 17px;
+
+}
+
+
+.quote-submit:hover {
+
+    background: #191919;
+
+}
+
+
+/* ================= MODAL RESPONSIVE ================= */
+
+@media (max-width: 767px) {
+
+    .quote-modal-header {
+
+        padding: 30px 25px 25px;
+
+    }
+
+    .quote-modal-header h2 {
+
+        font-size: 27px;
+
+    }
+
+    .quote-form-body {
+
+        grid-template-columns: 1fr;
+
+        padding: 25px;
+
+    }
+
+    .quote-full {
+
+        grid-column: auto;
+
+    }
+
+    .quote-modal-footer {
+
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        padding: 20px 25px;
+
+    }
+
+    .quote-submit {
+
+        width: 100%;
+
+        justify-content: center;
+
+    }
+
+}

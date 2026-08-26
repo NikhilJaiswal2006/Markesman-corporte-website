@@ -1,0 +1,349 @@
+/* ================= ACHIEVEMENTS ================= */
+
+.achievements-section {
+
+    padding: 70px 0;
+
+    background: #191919;
+
+    color: #ffffff;
+
+}
+
+
+/* ================= TOP ================= */
+
+.achievements-top {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    padding-bottom: 55px;
+
+    border-bottom: 1px solid #383838;
+
+}
+
+
+.achievements-label {
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    color: #c6922d;
+
+}
+
+
+.achievements-top p {
+
+    max-width: 440px;
+
+    margin: 0;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #929292;
+
+}
+
+
+/* ================= STATEMENT ================= */
+
+.achievements-statement {
+
+    padding: 70px 0 80px;
+
+}
+
+
+.achievements-statement h2 {
+
+    max-width: 900px;
+
+    margin: 0;
+
+    font-size: 72px;
+
+    line-height: 1;
+
+    font-weight: 700;
+
+    letter-spacing: -2px;
+
+}
+
+
+.achievements-statement h2 span {
+
+    color: #ffffff;
+
+}
+
+
+.achievements-statement h2 strong {
+
+    color: #c6922d;
+
+    font-weight: 700;
+
+}
+
+
+/* ================= STATS ================= */
+
+.stats-wrapper {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid #383838;
+
+    border-bottom: 1px solid #383838;
+
+}
+
+
+.stat-item {
+
+    min-height: 270px;
+
+    padding: 40px 30px;
+
+    border-right: 1px solid #383838;
+
+    transition: background 0.35s ease;
+
+}
+
+
+.stat-item:first-child {
+
+    border-left: 1px solid #383838;
+
+}
+
+
+.stat-item:hover {
+
+    background: #202020;
+
+}
+
+
+/* Number */
+
+.stat-number {
+
+    margin-bottom: 22px;
+
+    font-size: 64px;
+
+    line-height: 1;
+
+    font-weight: 700;
+
+    color: #ffffff;
+
+}
+
+
+.stat-number span {
+
+    color: #c6922d;
+
+    font-size: 38px;
+
+}
+
+
+/* Title */
+
+.stat-title {
+
+    margin-bottom: 12px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    color: #eeeeee;
+
+}
+
+
+/* Description */
+
+.stat-item p {
+
+    max-width: 220px;
+
+    margin: 0;
+
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    color: #777777;
+
+}
+
+
+/* ================= BOTTOM ================= */
+
+.achievements-bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    padding-top: 25px;
+
+}
+
+
+.achievements-bottom span {
+
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    color: #666666;
+
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 991px) {
+
+    .achievements-section {
+
+        padding: 90px 0;
+
+    }
+
+
+    .achievements-statement h2 {
+
+        font-size: 55px;
+
+    }
+
+
+    .stats-wrapper {
+
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+
+
+    .stat-item:nth-child(2) {
+
+        border-right: none;
+
+    }
+
+
+    .stat-item:nth-child(3),
+
+    .stat-item:nth-child(4) {
+
+        border-top: 1px solid #383838;
+
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .achievements-section {
+
+        padding: 70px 0;
+
+    }
+
+
+    .achievements-top {
+
+        display: block;
+
+    }
+
+
+    .achievements-top p {
+
+        margin-top: 20px;
+
+    }
+
+
+    .achievements-statement {
+
+        padding: 50px 0 60px;
+
+    }
+
+
+    .achievements-statement h2 {
+
+        font-size: 42px;
+
+        letter-spacing: -1px;
+
+    }
+
+
+    .stats-wrapper {
+
+        grid-template-columns: 1fr;
+
+    }
+
+
+    .stat-item,
+
+    .stat-item:nth-child(2) {
+
+        border-right: none;
+
+        border-left: none;
+
+        border-top: 1px solid #383838;
+
+    }
+
+
+    .stat-item:first-child {
+
+        border-top: none;
+
+    }
+
+
+    .stat-item:nth-child(3),
+
+    .stat-item:nth-child(4) {
+
+        border-top: 1px solid #383838;
+
+    }
+
+
+    .stat-number {
+
+        font-size: 52px;
+
+    }
+
+}

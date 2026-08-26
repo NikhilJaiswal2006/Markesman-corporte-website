@@ -1,82 +1,372 @@
-*{
-  margin: 0;
-  padding: 0;
+/* ================= NAVBAR ================= */
 
-}
-html{
-    scroll-behavior: smooth;
-}
+.navbar {
 
-/* navbar */
-.navbar{
-    background:white;
-    padding:20px 0;
-    box-shadow:0 5px 20px rgba(0,0,0,0.08);
-}
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 
+    width: 100%;
 
-.navbar-brand img{
+    background: rgba(255, 255, 255, 0.97);
 
-    width:160px;
+    padding: 16px 0;
+
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+
+    transition: all 0.3s ease;
 
 }
 
 
-.nav-link{
+/* ================= LOGO ================= */
 
-    color:#222;
-    font-size:16px;
-    font-weight:500;
-    margin:0 10px;
-    position:relative;
+.navbar-brand {
 
-}
+    display: flex;
 
+    align-items: center;
 
-.nav-link::after{
-
-    content:"";
-    position:absolute;
-    left:0;
-    bottom:-5px;
-    width:0;
-    height:2px;
-    background:#ff6b00;
-    transition:0.3s;
+    padding: 0;
 
 }
 
 
-.nav-link:hover::after{
+.navbar-brand img {
 
-    width:100%;
+    width: 155px;
 
-}
+    height: auto;
 
-
-.nav-link:hover{
-
-    color:#ff6b00;
+    display: block;
 
 }
 
 
-/* Quote Button */
+/* ================= NAV LINKS ================= */
 
-.quote-btn{
+.navbar-nav {
 
-    background:#ff6b00;
-    color:white;
-    padding:12px 25px;
-    border-radius:30px;
-    font-weight:600;
+    gap: 4px;
 
 }
 
 
-.quote-btn:hover{
+.nav-link {
 
-    background:#0b1f3a;
-    color:white;
+    position: relative;
+
+    display: inline-block;
+
+    padding: 9px 11px !important;
+
+    color: #222222 !important;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
 
 }
+
+
+/* Underline */
+
+.nav-link::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 11px;
+
+    bottom: 2px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: #c6922d;
+
+    transition: width 0.3s ease;
+
+}
+
+
+/* Hover */
+
+.nav-link:hover {
+
+    color: #a47727 !important;
+
+}
+
+
+.nav-link:hover::after {
+
+    width: calc(100% - 22px);
+
+}
+
+
+/* Active */
+
+.nav-link.active {
+
+    color: #a47727 !important;
+
+}
+
+
+.nav-link.active::after {
+
+    width: calc(100% - 22px);
+
+}
+
+
+/* ================= QUOTE BUTTON ================= */
+
+.quote-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 11px 19px !important;
+
+    border-radius: 0;
+
+    border: 1px solid #c6922d;
+
+    background: #c6922d;
+
+    color: #ffffff !important;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+
+}
+
+
+.quote-btn span {
+
+    font-size: 17px;
+
+    transition: transform 0.3s ease;
+
+}
+
+
+.quote-btn:hover {
+
+    background: #171717;
+
+    border-color: #171717;
+
+    color: #ffffff !important;
+
+}
+
+
+.quote-btn:hover span {
+
+    transform: translate(3px, -3px);
+
+}
+
+
+/* ================= MOBILE TOGGLE ================= */
+
+.navbar-toggler {
+
+    width: 45px;
+
+    height: 42px;
+
+    padding: 0;
+
+    border: 1px solid #dddddd;
+
+    border-radius: 0;
+
+    background: #ffffff;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    box-shadow: none !important;
+
+}
+
+
+/* Custom hamburger */
+
+.navbar-toggler-icon {
+
+    width: 22px;
+
+    height: 16px;
+
+    background-image: none !important;
+
+    position: relative;
+
+    border-top: 2px solid #222;
+
+    border-bottom: 2px solid #222;
+
+}
+
+
+.navbar-toggler-icon::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 5px;
+
+    width: 100%;
+
+    height: 2px;
+
+    background: #222;
+
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 991px) {
+
+    .navbar {
+
+        padding: 13px 0;
+
+    }
+
+
+    .navbar-brand img {
+
+        width: 135px;
+
+    }
+
+
+    .navbar-collapse {
+
+        margin-top: 15px;
+
+        padding: 15px 0 5px;
+
+        border-top: 1px solid #eeeeee;
+
+    }
+
+
+    .navbar-nav {
+
+        align-items: stretch !important;
+
+        gap: 0;
+
+    }
+
+
+    .nav-item {
+
+        width: 100%;
+
+    }
+
+
+    .nav-link {
+
+        width: 100%;
+
+        padding: 13px 5px !important;
+
+        font-size: 14px;
+
+    }
+
+
+    .nav-link::after {
+
+        display: none;
+
+    }
+
+
+    .nav-link:hover,
+
+    .nav-link.active {
+
+        background: #f7f5f0;
+
+        color: #a47727 !important;
+
+    }
+
+
+    .quote-btn {
+
+        width: 100%;
+
+        justify-content: center;
+
+        padding: 12px 20px !important;
+
+    }
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 575px) {
+
+    .navbar {
+
+        padding: 12px 0;
+
+    }
+
+
+    .navbar-brand img {
+
+        width: 125px;
+
+    }
+
+
+    .navbar-toggler {
+
+        width: 40px;
+
+        height: 38px;
+
+    }
+
+
+    .navbar-collapse {
+
+        margin-top: 12px;
+
+    }
+
+}   

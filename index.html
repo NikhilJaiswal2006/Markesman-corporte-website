@@ -7,97 +7,169 @@
   <link rel="stylesheet" href="./assests/css/style.css">
   <link rel="stylesheet" href="./assests/css/Navbar.css">
   <link rel="stylesheet" href="./assests/css//home.css">
+  <link rel="stylesheet" href="./assests/css/about.css">
+  <link rel="stylesheet" href="./assests/css/services.css">
+  <link rel="stylesheet" href="./assests/css/industry.css">
+  <link rel="stylesheet" href="./assests/css/projects.css">
+  <link rel="stylesheet" href="./assests/css/Why-marksman.css">
+  <link rel="stylesheet" href="./assests/css/Achivement.css">
+
+  <link rel="stylesheet" href="./assests/css/contact.css">
+  <link rel="stylesheet" href="./assests/css/Quote-model.css">
+
+  <link rel="stylesheet" href="./assests/css/footer.css">
+
+
+
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
   <title>Document</title>
 </head>
 <body>
 
 
-<!-- navbar section -->
+<!-- ================= NAVBAR ================= -->
 
 <nav class="navbar navbar-expand-lg">
 
-    <div class="container">
+    <div class="container-fluid px-lg-5 px-3">
 
         <!-- Logo -->
         <a class="navbar-brand" href="#home">
-            <img src="./assests//images/marksman.png  " 
-                 alt="Marksmen Group Logo">
+            <img
+                src="./assests/images/marksman.png"
+                alt="Marksmen Group Logo"
+            >
         </a>
 
 
-        <!-- Mobile Toggle Button -->
-        <button class="navbar-toggler" 
-                type="button" 
-                data-bs-toggle="collapse" 
-                data-bs-target="#navbarMenu">
+        <!-- Mobile Toggle -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarMenu"
+            aria-controls="navbarMenu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+        >
 
-            <span class="navbar-toggler-icon"></span> 
+            <span class="navbar-toggler-icon"></span>
 
         </button>
 
 
         <!-- Navbar Menu -->
-        <div class="collapse navbar-collapse" id="navbarMenu">
+        <div
+            class="collapse navbar-collapse"
+            id="navbarMenu"
+        >
 
+            <ul class="navbar-nav ms-auto align-items-lg-center">
 
-            <ul class="navbar-nav ms-auto align-items-center">
-
-
+                <!-- Home -->
                 <li class="nav-item">
-                    <a class="nav-link active" href="#home">
+                    <a
+                        class="nav-link active"
+                        href="#home"
+                    >
                         Home
                     </a>
                 </li>
 
 
+                <!-- About -->
                 <li class="nav-item">
-                    <a class="nav-link" href="#about">
+                    <a
+                        class="nav-link"
+                        href="#about"
+                    >
                         About Us
                     </a>
                 </li>
 
 
+                <!-- Services -->
                 <li class="nav-item">
-                    <a class="nav-link" href="#services">
+                    <a
+                        class="nav-link"
+                        href="#services"
+                    >
                         Services
                     </a>
                 </li>
 
 
+                <!-- Industries -->
                 <li class="nav-item">
-                    <a class="nav-link" href="#industries">
+                    <a
+                        class="nav-link"
+                        href="#industries"
+                    >
                         Industries
                     </a>
                 </li>
 
 
+                <!-- Projects -->
                 <li class="nav-item">
-                    <a class="nav-link" href="#projects">
+                    <a
+                        class="nav-link"
+                        href="#projects"
+                    >
                         Projects
                     </a>
                 </li>
 
 
+                <!-- Why Marksmen -->
                 <li class="nav-item">
-                    <a class="nav-link" href="#contact">
+                    <a
+                        class="nav-link"
+                        href="#why-marksmen"
+                    >
+                        Why Marksmen
+                    </a>
+                </li>
+
+
+                <!-- Achievements -->
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="#achievements"
+                    >
+                        Our Impact
+                    </a>
+                </li>
+
+
+                <!-- Contact -->
+                <li class="nav-item">
+                    <a
+                        class="nav-link"
+                        href="#contact"
+                    >
                         Contact
                     </a>
                 </li>
 
 
-                <!-- CTA Button -->
-                <li class="nav-item ms-lg-3">
+                <!-- CTA -->
+             <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
 
-                    <a href="#contact" class="btn quote-btn">
-                        Get Quote
-                    </a>
+    <button
+        type="button"
+        class="btn quote-btn"
+        data-bs-toggle="modal"
+        data-bs-target="#quoteModal"
+    >
+        Request a Quote
+        <span>↗</span>
+    </button>
 
-                </li>
-
+</li>
 
             </ul>
-
 
         </div>
 
@@ -305,48 +377,1644 @@
 </section>
 
  <!-- Hero section  -->
-<section id="home" class="hero">
-<div class="container">
-  <div class="row align-items-center">
-
-    <!-- left side -->
-     <div class="col-lg-6">
-      <p class="hero-subtitle">MARKSMeN GROUP</p>
-      <h1>Building Trust.</h1>
-      <h1>Delivering Excellence.</h1>
-
-      <p>
-       Headquartered in Bhopal, Madhya Pradesh,
-      Marksmen Group provides infrastructure
-      solutions across Central India.
-     </p>  
+<!-- Hero Section -->
 
 
-        <!-- hero button -->
-      <div class="hero-button">
-        <a href="#about" class="btn btn-primary">Explore More</a>
+<!-- About Section -->
+<!-- =========================
+     ABOUT SECTION
+========================= -->
 
-        <a href="#contact" class="btn btn-outline-light">contat Us </a>
-      </div>    
-     </div>
+<section id="about" class="about-section">
 
-     <!-- right side -->
-     <div class="colo-lg-6">
-  
-     <img src="./assests//images/compony mark.jpeg" alt="marksman-compony-image">
+    <div class="container-fluid">
 
-     </div>
-  </div>
+        <div class="row align-items-center g-0">
 
-</div>
+
+            <!-- LEFT IMAGE -->
+            <div class="col-lg-6">
+
+                <div class="about-image">
+
+                    <img
+                        src="./assests/images/about-section-image.jpeg"
+                        alt="Marksmen Group Infrastructure"
+                    >
+
+                    <div class="about-image-label">
+                        <span>MARKSMEN</span>
+                        <small>GROUP</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-6">
+
+                <div class="about-content">
+
+                    <span class="about-subtitle">
+                        ABOUT MARKSMEN GROUP
+                    </span>
+
+
+                    <h2>
+                        Building Infrastructure.
+                        <span>Creating Opportunities.</span>
+                    </h2>
+
+
+                    <p class="about-description">
+                        Marksmen Group is an infrastructure solutions
+                        company headquartered in Bhopal, Madhya Pradesh,
+                        serving projects across Central India.
+                    </p>
+
+
+                    <p class="about-description">
+                        Our approach combines practical expertise,
+                        disciplined execution and a strong commitment
+                        to quality. We focus on delivering dependable
+                        solutions that create lasting value for our
+                        clients and the communities we serve.
+                    </p>
+
+
+                    <!-- HIGHLIGHTS -->
+
+                    <div class="about-highlights">
+
+                        <div class="about-highlight">
+
+                            <strong>01</strong>
+
+                            <div>
+                                <h4>Quality Driven</h4>
+                                <p>
+                                    Focused on consistent quality
+                                    and reliable execution.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-highlight">
+
+                            <strong>02</strong>
+
+                            <div>
+                                <h4>Professional Execution</h4>
+                                <p>
+                                    Structured approach from planning
+                                    to project delivery.
+                                </p>
+                            </div>
+
+                        </div>
+
+
+                        <div class="about-highlight">
+
+                            <strong>03</strong>
+
+                            <div>
+                                <h4>Long-Term Value</h4>
+                                <p>
+                                    Building solutions designed
+                                    for lasting impact.
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <a href="#services" class="about-link">
+                        Explore Our Services
+                        <span>→</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
 </section>
 
 
- <!-- about section -->
+<!-- Services Section -->
+<section id="services" class="services-section">
+
+    <div class="container-fluid px-5">
+
+        <!-- Section Heading -->
+  <div class="services-heading">
+
+    <div class="services-title-row">
+        <div>
+            <p class="services-subtitle">OUR SERVICES</p>
+
+            <h2>
+                Infrastructure.
+                <span>Built Better.</span>
+            </h2>
+        </div>
+
+        <p class="services-intro">
+            From infrastructure development to project execution,
+            Marksmen Group delivers dependable solutions built around
+            quality, precision and long-term performance.
+        </p>
+    </div>
+
+</div>
+
+
+        <!-- Services Cards -->
+        <div class="row g-4">
+
+
+            <!-- Service 1 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🏗️
+                    </div>
+
+                    <div class="service-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Infrastructure Development
+                    </h3>
+
+                    <p>
+                        End-to-end infrastructure solutions designed
+                        to support large-scale development and
+                        sustainable growth.
+                    </p>
+
+                    <a href="#">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 2 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🧱
+                    </div>
+
+                    <div class="service-number">
+                        02
+                    </div>
+
+                    <h3>
+                        Civil & Structural Works
+                    </h3>
+
+                    <p>
+                        Reliable civil and structural solutions with
+                        attention to precision, durability and
+                        construction quality.
+                    </p>
+
+                    <a href="#">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 3 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🛣️
+                    </div>
+
+                    <div class="service-number">
+                        03
+                    </div>
+
+                    <h3>
+                        Road & Highway Solutions
+                    </h3>
+
+                    <p>
+                        Infrastructure solutions focused on improving
+                        connectivity, mobility and regional development.
+                    </p>
+
+                    <a href="#">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 4 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🏢
+                    </div>
+
+                    <div class="service-number">
+                        04
+                    </div>
+
+                    <h3>
+                        Commercial & Industrial Projects
+                    </h3>
+
+                    <p>
+                        Project solutions for commercial and industrial
+                        developments built around performance and
+                        long-term value.
+                    </p>
+
+                    <a href="#">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 5 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        📋
+                    </div>
+
+                    <div class="service-number">
+                        05
+                    </div>
+
+                    <h3>
+                        Project Management
+                    </h3>
+
+                    <p>
+                        Structured project planning and execution to
+                        maintain quality, timelines and operational
+                        efficiency.
+                    </p>
+
+                    <a href="#">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Service 6 -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="service-card">
+
+                    <div class="service-icon">
+                        🔧
+                    </div>
+
+                    <div class="service-number">
+                        06
+                    </div>
+
+                    <h3>
+                        Maintenance & Development
+                    </h3>
+
+                    <p>
+                        Ongoing maintenance and development solutions
+                        that help infrastructure perform efficiently
+                        over the long term.
+                    </p>
+
+                    <a href="#">
+                        Explore Service →
+                    </a>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+</section>
 
 
 
- <!-- contact section -->
+<!-- ================= INDUSTRIES SECTION ================= -->
+<!-- ================= INDUSTRIES SECTION ================= -->
+
+<section id="industries" class="industries-section">
+
+    <div class="container-fluid px-5">
+
+        <div class="row align-items-start">
+
+            <!-- Left Content -->
+            <div class="col-lg-5">
+
+                <div class="industries-intro">
+
+                    <span class="industries-label">
+                        INDUSTRIES WE SERVE
+                    </span>
+
+                    <div class="industries-big-number">
+                        04
+                    </div>
+
+                    <h2>
+                        Experience
+                        <span>Across Sectors.</span>
+                    </h2>
+
+                    <p>
+                        Marksmen Group brings its infrastructure
+                        expertise to diverse sectors, delivering
+                        dependable solutions that respond to the
+                        unique demands of every project.
+                    </p>
+
+                    <a href="#contact" class="industries-link">
+                        Discuss Your Project
+                        <span>↗</span>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Industries -->
+            <div class="col-lg-7">
+
+                <div class="industries-list">
+
+                    <!-- Industry 01 -->
+                    <div class="industry-row">
+
+                        <div class="industry-index">
+                            01
+                        </div>
+
+                        <div class="industry-content">
+
+                            <h3>
+                                Infrastructure Development
+                            </h3>
+
+                            <p>
+                                Large-scale infrastructure solutions
+                                supporting sustainable regional growth.
+                            </p>
+
+                        </div>
+
+                        <div class="industry-arrow">
+                            ↗
+                        </div>
+
+                    </div>
+
+
+                    <!-- Industry 02 -->
+                    <div class="industry-row">
+
+                        <div class="industry-index">
+                            02
+                        </div>
+
+                        <div class="industry-content">
+
+                            <h3>
+                                Industrial Development
+                            </h3>
+
+                            <p>
+                                Purpose-built solutions for industrial
+                                facilities and operational environments.
+                            </p>
+
+                        </div>
+
+                        <div class="industry-arrow">
+                            ↗
+                        </div>
+
+                    </div>
+
+
+                    <!-- Industry 03 -->
+                    <div class="industry-row">
+
+                        <div class="industry-index">
+                            03
+                        </div>
+
+                        <div class="industry-content">
+
+                            <h3>
+                                Commercial Projects
+                            </h3>
+
+                            <p>
+                                Modern commercial developments focused
+                                on functionality, quality and value.
+                            </p>
+
+                        </div>
+
+                        <div class="industry-arrow">
+                            ↗
+                        </div>
+
+                    </div>
+
+
+                    <!-- Industry 04 -->
+                    <div class="industry-row">
+
+                        <div class="industry-index">
+                            04
+                        </div>
+
+                        <div class="industry-content">
+
+                            <h3>
+                                Roads & Highways
+                            </h3>
+
+                            <p>
+                                Road infrastructure designed to improve
+                                connectivity and regional mobility.
+                            </p>
+
+                        </div>
+
+                        <div class="industry-arrow">
+                            ↗
+                        </div>
+
+                    </div>
+
+
+                    <!-- Industry 05 -->
+                    <div class="industry-row">
+
+                        <div class="industry-index">
+                            05
+                        </div>
+
+                        <div class="industry-content">
+
+                            <h3>
+                                Public Infrastructure
+                            </h3>
+
+                            <p>
+                                Infrastructure solutions contributing
+                                to better public spaces and facilities.
+                            </p>
+
+                        </div>
+
+                        <div class="industry-arrow">
+                            ↗
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROJECTS SECTION ================= -->
+
+<section id="projects" class="projects-section">
+
+    <div class="container-fluid px-5">
+
+        <!-- Heading -->
+        <div class="projects-heading">
+
+            <div>
+                <span class="projects-label">
+                    OUR PROJECTS
+                </span>
+
+                <h2>
+                    Projects That
+                    <span>Define Us.</span>
+                </h2>
+            </div>
+
+            <p>
+                From large-scale infrastructure to commercial
+                developments, our projects reflect our commitment
+                to quality, precision and dependable execution.
+            </p>
+
+        </div>
+
+
+        <!-- Featured Project -->
+        <div class="featured-project">
+
+            <!-- Image -->
+            <div class="featured-project-image">
+
+                <img
+                    src="./assests/images/project-main.jpeg"
+                    alt="Marksmen Group Infrastructure Project"
+                >
+
+            </div>
+
+
+            <!-- Content -->
+            <div class="featured-project-content">
+
+                <span class="project-category">
+                    FEATURED PROJECT
+                </span>
+
+                <h3>
+                    Infrastructure
+                    <br>
+                    Development
+                </h3>
+
+                <p>
+                    Delivering high-quality infrastructure solutions
+                    with a focus on engineering excellence,
+                    efficiency and long-term performance.
+                </p>
+
+                <div class="project-meta">
+
+                    <div>
+                        <span>SECTOR</span>
+                        <strong>Infrastructure</strong>
+                    </div>
+
+                    <div>
+                        <span>LOCATION</span>
+                        <strong>Central India</strong>
+                    </div>
+
+                </div>
+
+                <a href="#" class="project-view-btn">
+                    View Project
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Other Projects -->
+
+        <div class="projects-list">
+
+            <!-- Project 01 -->
+            <div class="project-item">
+
+                <div class="project-item-number">
+                    01
+                </div>
+
+                <div class="project-item-name">
+                    <h3>
+                        Commercial Development
+                    </h3>
+
+                    <span>
+                        Commercial
+                    </span>
+                </div>
+
+                <div class="project-item-arrow">
+                    ↗
+                </div>
+
+            </div>
+
+
+            <!-- Project 02 -->
+            <div class="project-item">
+
+                <div class="project-item-number">
+                    02
+                </div>
+
+                <div class="project-item-name">
+                    <h3>
+                        Road & Highway Development
+                    </h3>
+
+                    <span>
+                        Infrastructure
+                    </span>
+                </div>
+
+                <div class="project-item-arrow">
+                    ↗
+                </div>
+
+            </div>
+
+
+            <!-- Project 03 -->
+            <div class="project-item">
+
+                <div class="project-item-number">
+                    03
+                </div>
+
+                <div class="project-item-name">
+                    <h3>
+                        Industrial Infrastructure
+                    </h3>
+
+                    <span>
+                        Industrial
+                    </span>
+                </div>
+
+                <div class="project-item-arrow">
+                    ↗
+                </div>
+
+            </div>
+
+
+            <!-- Project 04 -->
+            <div class="project-item">
+
+                <div class="project-item-number">
+                    04
+                </div>
+
+                <div class="project-item-name">
+                    <h3>
+                        Civil & Structural Works
+                    </h3>
+
+                    <span>
+                        Civil Engineering
+                    </span>
+                </div>
+
+                <div class="project-item-arrow">
+                    ↗
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHY MARKSMEN SECTION ================= -->
+
+<section id="why-marksmen" class="why-marksmen-section">
+
+    <div class="container-fluid px-5">
+
+        <!-- Top Statement -->
+        <div class="why-top">
+
+            <div class="why-number">
+                05
+            </div>
+
+            <div class="why-heading">
+
+                <span class="why-label">
+                    WHY MARKSMEN
+                </span>
+
+                <h2>
+                    Built on
+                    <em>Experience.</em>
+                    Driven by
+                    <strong>Excellence.</strong>
+                </h2>
+
+            </div>
+
+            <div class="why-description">
+
+                <p>
+                    We combine practical experience, skilled
+                    execution and a commitment to quality to
+                    deliver infrastructure that stands the test
+                    of time.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Strengths -->
+        <div class="strengths-wrapper">
+
+            <!-- Strength 01 -->
+            <div class="strength-row">
+
+                <div class="strength-count">
+                    01
+                </div>
+
+                <div class="strength-title">
+                    <h3>
+                        Experience That Matters
+                    </h3>
+                </div>
+
+                <div class="strength-text">
+                    <p>
+                        Our experience across infrastructure and
+                        construction enables us to approach every
+                        project with practical knowledge and
+                        confidence.
+                    </p>
+                </div>
+
+                <div class="strength-symbol">
+                    +
+                </div>
+
+            </div>
+
+
+            <!-- Strength 02 -->
+            <div class="strength-row">
+
+                <div class="strength-count">
+                    02
+                </div>
+
+                <div class="strength-title">
+                    <h3>
+                        Quality Without Compromise
+                    </h3>
+                </div>
+
+                <div class="strength-text">
+                    <p>
+                        We maintain a strong focus on materials,
+                        workmanship, safety and execution standards
+                        throughout every stage of development.
+                    </p>
+                </div>
+
+                <div class="strength-symbol">
+                    +
+                </div>
+
+            </div>
+
+
+            <!-- Strength 03 -->
+            <div class="strength-row">
+
+                <div class="strength-count">
+                    03
+                </div>
+
+                <div class="strength-title">
+                    <h3>
+                        Reliable Project Execution
+                    </h3>
+                </div>
+
+                <div class="strength-text">
+                    <p>
+                        Structured planning and disciplined execution
+                        help us maintain project timelines, efficiency
+                        and consistent delivery.
+                    </p>
+                </div>
+
+                <div class="strength-symbol">
+                    +
+                </div>
+
+            </div>
+
+
+            <!-- Strength 04 -->
+            <div class="strength-row">
+
+                <div class="strength-count">
+                    04
+                </div>
+
+                <div class="strength-title">
+                    <h3>
+                        Built for Long-Term Value
+                    </h3>
+                </div>
+
+                <div class="strength-text">
+                    <p>
+                        We focus on creating infrastructure that
+                        delivers lasting value for clients,
+                        communities and the regions we serve.
+                    </p>
+                </div>
+
+                <div class="strength-symbol">
+                    +
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ACHIEVEMENTS SECTION ================= -->
+
+<section id="achievements" class="achievements-section">
+
+    <div class="container-fluid px-5">
+
+        <!-- Top -->
+        <div class="achievements-top">
+
+            <span class="achievements-label">
+                OUR IMPACT
+            </span>
+
+            <p>
+                A growing legacy built through consistent
+                execution, trusted partnerships and a commitment
+                to infrastructure excellence.
+            </p>
+
+        </div>
+
+
+        <!-- Main Statement -->
+
+        <div class="achievements-statement">
+
+            <h2>
+                <span>Experience.</span>
+                Execution.
+                <strong>Impact.</strong>
+            </h2>
+
+        </div>
+
+
+        <!-- Statistics -->
+
+        <div class="stats-wrapper">
+
+            <!-- Stat 01 -->
+            <div class="stat-item">
+
+                <div class="stat-number">
+                    24<span>+</span>
+                </div>
+
+                <div class="stat-title">
+                    Years of Experience
+                </div>
+
+                <p>
+                    Building expertise through years
+                    of infrastructure experience.
+                </p>
+
+            </div>
+
+
+            <!-- Stat 02 -->
+            <div class="stat-item">
+
+                <div class="stat-number">
+                    100<span>+</span>
+                </div>
+
+                <div class="stat-title">
+                    Projects Delivered
+                </div>
+
+                <p>
+                    Projects executed with a focus
+                    on quality and reliability.
+                </p>
+
+            </div>
+
+
+            <!-- Stat 03 -->
+            <div class="stat-item">
+
+                <div class="stat-number">
+                    50<span>+</span>
+                </div>
+
+                <div class="stat-title">
+                    Industry Professionals
+                </div>
+
+                <p>
+                    Skilled people contributing to
+                    successful project execution.
+                </p>
+
+            </div>
+
+
+            <!-- Stat 04 -->
+            <div class="stat-item">
+
+                <div class="stat-number">
+                    10<span>+</span>
+                </div>
+
+                <div class="stat-title">
+                    Key Sectors
+                </div>
+
+                <p>
+                    Diverse sectors supported through
+                    our infrastructure capabilities.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Bottom Line -->
+
+        <div class="achievements-bottom">
+
+            <span>
+                MARKSMEN GROUP
+            </span>
+
+            <span>
+                BUILT FOR TOMORROW
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact" class="contact-section">
+
+    <div class="container-fluid px-5">
+
+        <div class="contact-wrapper">
+
+            <!-- Left Side -->
+            <div class="contact-content">
+
+                <span class="contact-label">
+                    GET IN TOUCH
+                </span>
+
+                <h2>
+                    Let's Build
+                    <span>Something Strong.</span>
+                </h2>
+
+                <p>
+                    Have an infrastructure project in mind?
+                    Connect with Marksmen Group to discuss your
+                    requirements, project scope and opportunities
+                    for collaboration.
+                </p>
+
+
+                <!-- Contact Details -->
+
+                <div class="contact-details">
+
+                    <div class="contact-detail">
+
+                        <span class="detail-label">
+                            HEAD OFFICE
+                        </span>
+
+                        <p>
+                            Bhopal, Madhya Pradesh<br>
+                            Central India
+                        </p>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <span class="detail-label">
+                            CALL US
+                        </span>
+
+                        <a href="tel:+917000000000">
+                            +91 70000 00000
+                        </a>
+
+                    </div>
+
+
+                    <div class="contact-detail">
+
+                        <span class="detail-label">
+                            EMAIL
+                        </span>
+
+                        <a href="mailto:info@marksmen.com">
+                            info@marksmen.com
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Right Side Form -->
+
+            <div class="contact-form-wrapper">
+
+                <div class="form-heading">
+
+                    <span>
+                        PROJECT ENQUIRY
+                    </span>
+
+                    <h3>
+                        Tell us about your project.
+                    </h3>
+
+                </div>
+
+
+                <form class="contact-form">
+
+                    <div class="form-row">
+
+                        <div class="form-group">
+
+                            <label for="name">
+                                Your Name
+                            </label>
+
+                            <input
+                                type="text"
+                                id="name"
+                                placeholder="Enter your name"
+                            >
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="phone">
+                                Phone Number
+                            </label>
+
+                            <input
+                                type="tel"
+                                id="phone"
+                                placeholder="Enter phone number"
+                            >
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="project">
+                            Project Type
+                        </label>
+
+                        <select id="project">
+
+                            <option value="">
+                                Select project type
+                            </option>
+
+                            <option>
+                                Infrastructure Development
+                            </option>
+
+                            <option>
+                                Civil & Structural Works
+                            </option>
+
+                            <option>
+                                Roads & Highways
+                            </option>
+
+                            <option>
+                                Commercial Project
+                            </option>
+
+                            <option>
+                                Industrial Project
+                            </option>
+
+                            <option>
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="message">
+                            Project Details
+                        </label>
+
+                        <textarea
+                            id="message"
+                            rows="4"
+                            placeholder="Tell us briefly about your project..."
+                        ></textarea>
+
+                    </div>
+
+
+                    <button
+                        type="submit"
+                        class="contact-submit"
+                    >
+                        Send Enquiry
+                        <span>↗</span>
+                    </button>
+
+                </form>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= QUOTE MODAL ================= -->
+
+<div
+    class="modal fade"
+    id="quoteModal"
+    tabindex="-1"
+    aria-labelledby="quoteModalLabel"
+    aria-hidden="true"
+>
+
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+
+        <div class="modal-content quote-modal">
+
+            <!-- Header -->
+
+            <div class="quote-modal-header">
+
+                <div>
+
+                    <span class="quote-modal-label">
+                        PROJECT ENQUIRY
+                    </span>
+
+                    <h2 id="quoteModalLabel">
+                        Request a Quote
+                    </h2>
+
+                    <p>
+                        Tell us about your project and our team
+                        will get back to you.
+                    </p>
+
+                </div>
+
+
+                <button
+                    type="button"
+                    class="quote-close"
+                    data-bs-dismiss="modal"
+                    aria-label="Close"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <!-- Form -->
+
+            <form id="quoteForm">
+
+                <div class="quote-form-body">
+
+                    <!-- Name -->
+
+                    <div class="quote-field">
+
+                        <label for="quoteName">
+                            Full Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="quoteName"
+                            name="name"
+                            placeholder="Enter your full name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Phone -->
+
+                    <div class="quote-field">
+
+                        <label for="quotePhone">
+                            Phone Number
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="quotePhone"
+                            name="phone"
+                            placeholder="Enter your phone number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Email -->
+
+                    <div class="quote-field">
+
+                        <label for="quoteEmail">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="quoteEmail"
+                            name="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <!-- Project Type -->
+
+                    <div class="quote-field">
+
+                        <label for="quoteProject">
+                            Project Type
+                        </label>
+
+                        <select
+                            id="quoteProject"
+                            name="project"
+                            required
+                        >
+
+                            <option value="">
+                                Select project type
+                            </option>
+
+                            <option value="Infrastructure Development">
+                                Infrastructure Development
+                            </option>
+
+                            <option value="Civil & Structural">
+                                Civil & Structural Works
+                            </option>
+
+                            <option value="Roads & Highways">
+                                Roads & Highways
+                            </option>
+
+                            <option value="Commercial">
+                                Commercial Project
+                            </option>
+
+                            <option value="Industrial">
+                                Industrial Project
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <!-- Location -->
+
+                    <div class="quote-field quote-full">
+
+                        <label for="quoteLocation">
+                            Project Location
+                        </label>
+
+                        <input
+                            type="text"
+                            id="quoteLocation"
+                            name="location"
+                            placeholder="City / State"
+                        >
+
+                    </div>
+
+
+                    <!-- Message -->
+
+                    <div class="quote-field quote-full">
+
+                        <label for="quoteMessage">
+                            Project Requirements
+                        </label>
+
+                        <textarea
+                            id="quoteMessage"
+                            name="message"
+                            rows="4"
+                            placeholder="Briefly describe your project requirements..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Footer -->
+
+                <div class="quote-modal-footer">
+
+                    <span>
+                        We respect your project information.
+                    </span>
+
+                    <button
+                        type="submit"
+                        class="quote-submit"
+                    >
+                        Submit Enquiry
+                        <span>↗</span>
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+
+    <!-- Footer CTA -->
+    <div class="footer-cta">
+
+        <div class="container-fluid px-5">
+
+            <div class="footer-cta-content">
+
+                <span class="footer-label">
+                    START A CONVERSATION
+                </span>
+
+                <h2>
+                    Have a project
+                    <span>in mind?</span>
+                </h2>
+
+                <a href="#contact" class="footer-cta-btn">
+                    Let's Talk
+                    <span>↗</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- Main Footer -->
+    <div class="footer-main">
+
+        <div class="container-fluid px-5">
+
+            <div class="footer-grid">
+
+                <!-- Brand -->
+                <div class="footer-brand">
+
+                    <h3>MARKSMEN</h3>
+
+                    <span>GROUP</span>
+
+                    <p>
+                        Delivering dependable infrastructure
+                        solutions with a focus on quality,
+                        precision and long-term value.
+                    </p>
+
+                </div>
+
+
+                <!-- Navigation -->
+                <div class="footer-column">
+
+                    <h4>
+                        EXPLORE
+                    </h4>
+
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#industries">Industries</a>
+                    <a href="#projects">Projects</a>
+
+                </div>
+
+
+                <!-- Company -->
+                <div class="footer-column">
+
+                    <h4>
+                        COMPANY
+                    </h4>
+
+                    <a href="#why-marksmen">
+                        Why Marksmen
+                    </a>
+
+                    <a href="#achievements">
+                        Our Impact
+                    </a>
+
+                    <a href="#contact">
+                        Contact
+                    </a>
+
+                </div>
+
+
+                <!-- Contact -->
+                <div class="footer-contact">
+
+                    <h4>
+                        GET IN TOUCH
+                    </h4>
+
+                    <p>
+                        Bhopal, Madhya Pradesh
+                        <br>
+                        Central India
+                    </p>
+
+                    <a href="tel:+917000000000">
+                        +91 70000 00000
+                    </a>
+
+                    <a href="mailto:info@marksmen.com">
+                        info@marksmen.com
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Giant Brand -->
+            <div class="footer-watermark">
+                MARKSMEN
+            </div>
+
+
+            <!-- Bottom Bar -->
+            <div class="footer-bottom">
+
+                <p>
+                    © 2026 Marksmen Group.
+                    All Rights Reserved.
+                </p>
+
+                <p>
+                    Infrastructure • Engineering • Excellence
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
 
 
 
@@ -357,6 +2025,6 @@
 <script src="./assests/js/bootstrap.bundle.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
-
+<script src="./assests/js/script.js"></script>
 </body>
 </html>

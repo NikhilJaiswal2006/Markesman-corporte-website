@@ -1,0 +1,326 @@
+/* =========================================
+   ABOUT SECTION
+========================================= */
+
+.about-section {
+    background: #ffffff;
+    overflow: hidden;
+}
+
+
+/* =========================================
+   IMAGE
+========================================= */
+
+.about-image {
+    position: relative;
+
+    height: 650px;
+
+    overflow: hidden;
+
+    background: #222;
+}
+
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+
+    display: block;
+
+    object-fit: cover;
+
+    transition: transform 0.8s ease;
+}
+
+
+.about-image:hover img {
+    transform: scale(1.04);
+}
+
+
+/* Image Overlay */
+
+.about-image::after {
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        linear-gradient(
+            180deg,
+            rgba(0, 0, 0, 0.02),
+            rgba(0, 0, 0, 0.35)
+        );
+}
+
+
+/* Image Label */
+
+.about-image-label {
+    position: absolute;
+
+    z-index: 2;
+
+    left: 35px;
+    bottom: 35px;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 16px 20px;
+
+    background: rgba(255, 255, 255, 0.94);
+
+    backdrop-filter: blur(8px);
+}
+
+
+.about-image-label span {
+    font-size: 15px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #202428;
+}
+
+
+.about-image-label small {
+    margin-top: 3px;
+
+    font-size: 9px;
+
+    letter-spacing: 3px;
+
+    color: #c58b32;
+}
+
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.about-content {
+    max-width: 650px;
+
+    padding: 70px 7vw;
+}
+
+
+/* Subtitle */
+
+.about-subtitle {
+    display: inline-block;
+
+    margin-bottom: 18px;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    color: #555;
+}
+
+
+.about-subtitle::before {
+    content: "";
+
+    display: inline-block;
+
+    width: 28px;
+    height: 2px;
+
+    margin-right: 10px;
+
+    vertical-align: middle;
+
+    background: #c58b32;
+}
+
+
+/* Heading */
+
+.about-content h2 {
+    margin: 0 0 25px;
+
+    font-size: clamp(38px, 4vw, 58px);
+
+    line-height: 1.08;
+
+    letter-spacing: -1.5px;
+
+    font-weight: 700;
+
+    color: #202428;
+}
+
+
+.about-content h2 span {
+    display: block;
+
+    color: #c58b32;
+}
+
+
+/* Description */
+
+.about-description {
+    margin-bottom: 16px;
+
+    color: #68717a;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   HIGHLIGHTS
+========================================= */
+
+.about-highlights {
+    margin-top: 35px;
+
+    border-top: 1px solid #e2e4e5;
+}
+
+
+.about-highlight {
+    display: flex;
+
+    gap: 20px;
+
+    padding: 17px 0;
+
+    border-bottom: 1px solid #e2e4e5;
+}
+
+
+.about-highlight > strong {
+    min-width: 28px;
+
+    font-size: 12px;
+
+    color: #c58b32;
+
+    letter-spacing: 1px;
+}
+
+
+.about-highlight h4 {
+    margin: 0 0 4px;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    color: #202428;
+}
+
+
+.about-highlight p {
+    margin: 0;
+
+    font-size: 13px;
+
+    line-height: 1.5;
+
+    color: #737b82;
+}
+
+
+/* =========================================
+   CTA
+========================================= */
+
+.about-link {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin-top: 32px;
+
+    padding-bottom: 7px;
+
+    border-bottom: 1px solid #202428;
+
+    color: #202428;
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+
+.about-link span {
+    font-size: 20px;
+
+    transition: transform 0.3s ease;
+}
+
+
+.about-link:hover {
+    color: #c58b32;
+
+    border-color: #c58b32;
+}
+
+
+.about-link:hover span {
+    transform: translateX(5px);
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+
+    .about-image {
+        height: 500px;
+    }
+
+    .about-content {
+        max-width: 100%;
+
+        padding: 65px 7vw;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .about-image {
+        height: 400px;
+    }
+
+    .about-content {
+        padding: 55px 25px;
+    }
+
+    .about-content h2 {
+        font-size: 40px;
+    }
+
+    .about-image-label {
+        left: 20px;
+        bottom: 20px;
+    }
+
+}

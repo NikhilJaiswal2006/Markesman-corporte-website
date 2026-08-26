@@ -1,0 +1,372 @@
+/* ================= WHY MARKSMEN ================= */
+
+.why-marksmen-section {
+    position: relative;
+
+    padding: 60px 0;
+
+    background: #f5f3ef;
+
+    overflow: hidden;
+}
+
+
+/* ================= TOP AREA ================= */
+
+.why-top {
+    display: grid;
+
+    grid-template-columns: 100px 1fr 360px;
+
+    align-items: start;
+
+    gap: 50px;
+
+    margin-bottom: 90px;
+}
+
+
+/* Section Number */
+
+.why-number {
+    font-size: 14px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #a47727;
+
+    padding-top: 8px;
+}
+
+
+/* Heading */
+
+.why-label {
+    display: block;
+
+    margin-bottom: 20px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+
+    color: #777;
+}
+
+
+.why-heading h2 {
+    max-width: 650px;
+
+    margin: 0;
+
+    font-size: 55px;
+
+    line-height: 1.08;
+
+    font-weight: 700;
+
+    color: #181818;
+}
+
+
+.why-heading h2 em {
+    font-style: normal;
+
+    color: #a47727;
+}
+
+
+.why-heading h2 strong {
+    display: block;
+
+    font-weight: 700;
+}
+
+
+/* Description */
+
+.why-description {
+    padding-top: 42px;
+}
+
+
+.why-description p {
+    margin: 0;
+
+    font-size: 14px;
+
+    line-height: 1.9;
+
+    color: #686868;
+}
+
+
+/* ================= STRENGTHS ================= */
+
+.strengths-wrapper {
+    border-top: 1px solid #d5d2cc;
+}
+
+
+.strength-row {
+
+    display: grid;
+
+    grid-template-columns: 80px 1.1fr 1.5fr 60px;
+
+    align-items: center;
+
+    gap: 35px;
+
+    padding: 32px 10px;
+
+    border-bottom: 1px solid #d5d2cc;
+
+    transition: all 0.4s ease;
+
+    cursor: default;
+}
+
+
+/* Hover */
+
+.strength-row:hover {
+
+    padding-left: 25px;
+
+    background: rgba(255, 255, 255, 0.65);
+}
+
+
+/* Number */
+
+.strength-count {
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    color: #a47727;
+}
+
+
+/* Title */
+
+.strength-title h3 {
+
+    margin: 0;
+
+    font-size: 21px;
+
+    font-weight: 650;
+
+    color: #202020;
+
+    transition: color 0.3s ease;
+}
+
+
+.strength-row:hover .strength-title h3 {
+
+    color: #a47727;
+}
+
+
+/* Description */
+
+.strength-text p {
+
+    max-width: 470px;
+
+    margin: 0;
+
+    font-size: 13px;
+
+    line-height: 1.75;
+
+    color: #777;
+}
+
+
+/* Symbol */
+
+.strength-symbol {
+
+    width: 42px;
+
+    height: 42px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-left: auto;
+
+    border: 1px solid #cfcac0;
+
+    color: #555;
+
+    font-size: 22px;
+
+    font-weight: 300;
+
+    transition: all 0.4s ease;
+}
+
+
+.strength-row:hover .strength-symbol {
+
+    background: #a47727;
+
+    border-color: #a47727;
+
+    color: #ffffff;
+
+    transform: rotate(45deg);
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 1100px) {
+
+    .why-top {
+
+        grid-template-columns: 70px 1fr 280px;
+
+        gap: 30px;
+    }
+
+    .why-heading h2 {
+
+        font-size: 45px;
+    }
+
+    .strength-row {
+
+        grid-template-columns: 60px 1fr 1.3fr 50px;
+
+        gap: 25px;
+    }
+
+}
+
+
+@media (max-width: 991px) {
+
+    .why-marksmen-section {
+
+        padding: 90px 0;
+    }
+
+    .why-top {
+
+        grid-template-columns: 60px 1fr;
+
+        gap: 25px;
+
+        margin-bottom: 60px;
+    }
+
+    .why-description {
+
+        grid-column: 2;
+
+        padding-top: 0;
+
+        max-width: 500px;
+    }
+
+    .strength-row {
+
+        grid-template-columns: 50px 1fr 45px;
+
+        gap: 20px;
+    }
+
+    .strength-text {
+
+        grid-column: 2;
+
+        margin-top: -5px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .why-marksmen-section {
+
+        padding: 70px 0;
+    }
+
+    .why-top {
+
+        display: block;
+
+        margin-bottom: 50px;
+    }
+
+    .why-number {
+
+        margin-bottom: 20px;
+    }
+
+    .why-heading h2 {
+
+        font-size: 36px;
+    }
+
+    .why-description {
+
+        margin-top: 25px;
+    }
+
+    .strength-row {
+
+        grid-template-columns: 35px 1fr 35px;
+
+        gap: 12px;
+
+        padding: 25px 5px;
+    }
+
+    .strength-row:hover {
+
+        padding-left: 12px;
+    }
+
+    .strength-title h3 {
+
+        font-size: 17px;
+    }
+
+    .strength-text {
+
+        grid-column: 2 / 4;
+
+        margin-top: 0;
+    }
+
+    .strength-text p {
+
+        font-size: 12px;
+    }
+
+    .strength-symbol {
+
+        width: 32px;
+
+        height: 32px;
+
+        font-size: 17px;
+    }
+
+}

@@ -214,32 +214,3 @@ color:#0b1f3a;
     background:#ff6b00;
 }
 
-
-
-
-
-.hero{
-
-min-height:70vh;
-
-display:flex;
-
-align-items:center;
-
-}
-
-.hero h1{
-
-font-size:50px;
-
-font-weight:700;
-
-}
-
-.hero-image{
-
-border-radius:20px;
-
-box-shadow:0 20px 40px rgba(0,0,0,0.2);
-
-}
